@@ -95,20 +95,16 @@ st.divider()
 # 3. ช่องรับคำตอบ (ใช้ value ผูกกับตัวแปรตรงๆ เพื่อสั่งเคลียร์ได้)
 ans1 = st.text_input(
     "ข้อ 1: An `a _ _ l e` a day keeps the doctor away. 🍎",
-    value=st.session_state.ans1_val,
-)
+    value=st.session_state.ans1_val,)
 ans2 = st.text_input(
     "ข้อ 2: Cats love to eat `f _ s h`. 🐟",
-    value=st.session_state.ans2_val,
-)
+    value=st.session_state.ans2_val,)
 ans3 = st.text_input(
     "ข้อ 3: the `B o o _ s` are on the table. 📚",
-     value=st.session_state.ans3_val,
-)
+     value=st.session_state.ans3_val,)
 ans4 = st.text_input(
     "ข้อ 4: that man always eat `m _ n g o`.🥭 ",
-     value=st.session_state.ans4_val,    
-)
+     value=st.session_state.ans4_val,)
 # อัปเดตค่าล่าสุดเข้าตัวแปร
 st.session_state.ans1_val = ans1
 st.session_state.ans2_val = ans2
@@ -128,8 +124,7 @@ if "start" in st.session_state and not st.session_state.get("is_ended", False):
 
 # 5. แสดง Dialog ผลลัพธ์
 if st.session_state.get("is_ended", False):
-    show_result_dialog(ans1, ans2, ans3, ans4
-)
+    show_result_dialog(ans1, ans2, ans3, ans4)
 
 st.divider()
 st.write("นาย จิรายุ อิมัง 4/9 เลขที่39")
